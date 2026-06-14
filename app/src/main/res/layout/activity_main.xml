@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#1A1A2E"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingEnd="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="전자칠판 AI 안내"
+            android:textColor="#E0E0FF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <View
+            android:id="@+id/view_speaking"
+            android:layout_width="60dp"
+            android:layout_height="6dp"
+            android:background="#7F77DD"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="검색 (예: 터치 안됨, 와이파이, 저장)"
+            android:textSize="15sp"
+            android:background="#2A2A4A"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8888AA"
+            android:paddingHorizontal="16dp"
+            android:inputType="text"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:id="@+id/ll_categories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <ScrollView
+            android:id="@+id/scroll_items"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone">
+            <LinearLayout
+                android:id="@+id/ll_items"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+        </ScrollView>
+
+        <Button
+            android:id="@+id/btn_back"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="← 카테고리로 돌아가기"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.2"
+        android:orientation="vertical"
+        android:background="#12122A"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tv_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="궁금한 기능을 선택하거나 검색해 주세요"
+            android:textColor="#9090CC"
+            android:textSize="16sp"
+            android:paddingBottom="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#2A2A5A"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tv_answer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textColor="#E8E8FF"
+            android:textSize="20sp"
+            android:lineSpacingMultiplier="1.6"
+            android:gravity="top"/>
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="오프라인 작동 중 | 매뉴얼 기반 AI"
+            android:textColor="#555580"
+            android:textSize="12sp"
+            android:paddingTop="12dp"/>
+
+    </LinearLayout>
+</LinearLayout>
